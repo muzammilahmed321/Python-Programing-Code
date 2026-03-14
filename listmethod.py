@@ -1,0 +1,13 @@
+l=[12,0,3,2,9]
+print(l)
+#l.sort()
+#l.append(6)
+#print(l.index(2))
+#print(l)
+#print(l.count(l))
+#m=l.copy()
+#m[0]=0
+#l.insert(1,899)
+m=[900,1000,1100]
+l.extend(m)
+print(l)

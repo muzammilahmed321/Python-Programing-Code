@@ -1,0 +1,2 @@
+import jimmy
+jimmy.welcome()

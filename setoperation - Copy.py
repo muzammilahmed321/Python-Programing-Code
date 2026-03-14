@@ -1,0 +1,16 @@
+s1={1,2,5,7}
+s2={3,6,7}
+print(s1.union(s2))
+print(s1,s2)
+s1.update(s2)
+print(s1,s2)
+city1={"tokyo","madrid","berlin","delhi"}
+city2={"karachi","madrid","delhi","berlin"}   
+city3=city1.difference(city2)
+print(city3)
+print(city1.intersection(city2))
+print(city1.isdisjoint(city2))
+print(city1.issuperset(city2))
+print(city2.issubset(city1))
+city1.remove("madrid")
+print(city1)
